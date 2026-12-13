@@ -20,7 +20,7 @@ Food affordability is often discussed through inflation figures. This project lo
 
 The analysis focuses on **Nigeria**, with **Benin and Niger** used for comparison. Annual indicators cover **2017–2024**. Supplementary Nigerian food-price and Consumer Price Index (CPI) data provide additional context through **June 2025**.
 
-**Project:** Week 2 | Amdor Analytics Internship  
+**Author:** Daniella Egbuniwe  
 **Tools:** Power Query · Power BI · DAX
 
 ## View the Power BI Dashboard
@@ -153,7 +153,6 @@ The analysis shows that Nigeria's estimated cost of a healthy diet, diet unaffor
 Food security is not only about whether food is available. It is also about whether people can afford and access nutritious food.
 
 ---
-
-**Week 2 | Amdor Analytics Internship Project**  
+ 
 **Data Analytics · Food Security · Public Policy · Data Storytelling**
 
